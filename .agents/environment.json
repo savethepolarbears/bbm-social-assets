@@ -1,0 +1,3 @@
+{
+  "install": "if command -v identify >/dev/null 2>&1 && command -v exiftool >/dev/null 2>&1 && command -v jpegoptim >/dev/null 2>&1; then echo 'image tools already installed'; else sudo DEBIAN_FRONTEND=noninteractive apt-get update -qq && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq imagemagick libimage-exiftool-perl jpegoptim; fi && identify -version | head -1 && exiftool -ver && jpegoptim --version | head -1"
+}
